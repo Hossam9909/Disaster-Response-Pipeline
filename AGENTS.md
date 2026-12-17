@@ -7,3 +7,7 @@ Read the README and relevant code and data documentation before planning or begi
 3. Stop that stage if a required skill, source, prerequisite or check is missing, stale, or failed. Report what is blocked. Recheck material revisions and verify the exact result before delivery.
 
 Use the existing approved project environment. Keep data, model and evaluation evidence separated by dataset and version; do not introduce real personal data or production credentials. No tool access, spending, publication, deployment or data use is authorized by this file. Keep private work records and authorized private skill sources out of the public repository.
+
+## Additional workflow checks
+
+Before research or evaluation, read [the project supplement](docs/creator-workflows.md) and apply the relevant checks with the existing rules. Preserve stricter project constraints.
